@@ -11,3 +11,8 @@ Sources
    - Used for step by step into getting json into postgresSQL tables
 3. https://setapp.com/how-to/open-tar-gz-file#:~:text=To%20do%20so%2C%20just%20double,Terminal%20or%20third%2Dparty%20software.
    - Used to figure out how to unzip a .gz file via terminal
+4. https://stackoverflow.com/questions/64634539/transform-a-string-column-that-has-date-and-epoch-format-values-into-a-date-colu
+   - Used to convert EPOCH time into a functional timestamp that can easily be viewed
+5. https://stackoverflow.com/questions/67514079/how-to-extract-from-jsonb-array-postgres
+   - Used to figure out how to extract an array within JSON
+
